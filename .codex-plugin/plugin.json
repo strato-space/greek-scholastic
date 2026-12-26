@@ -1,0 +1,9 @@
+{
+  "name": "greek-scholastic",
+  "version": "0.1.0",
+  "description": "Greek-scholastic Codex skill: ontology-first critique.",
+  "author": {
+    "name": "Strato Space"
+  },
+  "skills": "./greek-scholastic/"
+}
