@@ -4,12 +4,12 @@ Greek Scholastic is a reasoning skill for critiquing text and structured artifac
 
 Use it for rigorous reasoning, detecting category mistakes, uncovering hidden assumptions, separating modalities, Greek/scholastic analysis, ontology-first critique, and minimal-repair analysis.
 
-See [`greek-scholastic/SKILL.md`](./greek-scholastic/SKILL.md) for the full analysis protocol.
+See [`greek-scholastic/SKILL.md`](./skills/greek-scholastic/SKILL.md) for the full analysis protocol.
 
 ## Contents
 
-- [`greek-scholastic/SKILL.md`](./greek-scholastic/SKILL.md) — the skill definition
-- [`greek-scholastic/agents/openai.yaml`](./greek-scholastic/agents/openai.yaml) — UI metadata for skill installers and clients
+- [`greek-scholastic/SKILL.md`](./skills/greek-scholastic/SKILL.md) — the skill definition
+- [`greek-scholastic/agents/openai.yaml`](./skills/greek-scholastic/agents/openai.yaml) — UI metadata for skill installers and clients
 - [`.claude/commands/greek-scholastic.md`](./.claude/commands/greek-scholastic.md) — ready-to-copy Claude Code slash command template
 - [`.cursor/rules/greek-scholastic.mdc`](./.cursor/rules/greek-scholastic.mdc) — ready-to-copy Cursor rule template
 
@@ -36,7 +36,7 @@ No separate submission is required for [skills.sh](https://skills.sh/): eligible
 Recommended install style is URL-first through the built-in `$skill-installer`, using the GitHub skill path directly:
 
 ```text
-Use $skill-installer to install https://github.com/strato-space/greek-scholastic/tree/main/greek-scholastic
+Use $skill-installer to install https://github.com/strato-space/greek-scholastic/tree/main/skills/greek-scholastic
 ```
 
 This keeps the instruction at the product level instead of exposing an implementation-specific helper script path.
@@ -44,7 +44,7 @@ This keeps the instruction at the product level instead of exposing an implement
 Direct equivalent GitHub URL:
 
 ```text
-https://github.com/strato-space/greek-scholastic/tree/main/greek-scholastic
+https://github.com/strato-space/greek-scholastic/tree/main/skills/greek-scholastic
 ```
 
 After installing, restart Codex to pick up the new skill.

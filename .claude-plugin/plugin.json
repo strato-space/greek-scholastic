@@ -1,9 +1,9 @@
 {
   "name": "greek-scholastic",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Ontology-first critique skill (definitions -> ontology -> logic -> modality); category mistakes, hidden assumptions, minimal repair.",
   "author": {
     "name": "Strato Space"
   },
-  "skills": "./greek-scholastic"
+  "skills": "./skills/"
 }
