@@ -1,6 +1,6 @@
 {
   "name": "greek-scholastic",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Greek-scholastic Codex skill: ontology-first critique (definitions -> ontology -> logic -> modality), category-mistake detection, minimal-repair analysis.",
-  "skills": "./greek-scholastic"
+  "skills": "./skills/"
 }
